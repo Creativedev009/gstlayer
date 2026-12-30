@@ -1,0 +1,19 @@
+.gstlayer-box p { margin: 6px 0; }
+.gstlayer-box code { font-size: 12px; }
+.gstlayer-ok { color: #116329; font-weight: 600; margin-left: 4px; }
+.gstlayer-warn { color: #7a5200; font-weight: 600; }
+.gstlayer-bad { color: #a12425; font-weight: 600; margin-left: 4px; }
+.gstlayer-lines { margin: 8px 0; font-size: 12px; }
+.gstlayer-lines th, .gstlayer-lines td { padding: 4px 6px; }
+.gstlayer-lines td:nth-child(n+2), .gstlayer-lines th:nth-child(n+2) { text-align: right; }
+.gstlayer-totals { width: 100%; font-size: 12px; border-collapse: collapse; }
+.gstlayer-totals th { text-align: left; font-weight: 500; padding: 2px 0; }
+.gstlayer-totals td { text-align: right; padding: 2px 0; }
+.gstlayer-totals .gstlayer-grand th, .gstlayer-totals .gstlayer-grand td { border-top: 1px solid #c3c4c7; font-weight: 600; padding-top: 4px; }
+.gstlayer-warnings { margin: 8px 0 0; padding: 8px 10px 8px 26px; background: #fcf9e8; border-left: 3px solid #dba617; font-size: 12px; }
+.gstlayer-warnings li { margin: 2px 0; list-style: disc; }
+.gstlayer-inline { margin-top: 8px; }
+.gstlayer-inline .button-link { font-size: 12px; }
+.gstlayer-status td, .gstlayer-status th { padding: 8px 10px; }
+.gstlayer-status tbody th { font-weight: 400; }
+.gstlayer-report tfoot td { font-weight: 600; }
