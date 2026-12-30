@@ -1,0 +1,907 @@
+# Copyright (C) 2026 Jasmeet Saini
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: GSTLayer 0.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gstlayer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-11T09:08:34+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: gstlayer\n"
+
+#. Plugin Name of the plugin
+#: gstlayer.php
+msgid "GSTLayer"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: gstlayer.php
+msgid "https://gstlayer-store.creative-solution-dev-site.workers.dev/"
+msgstr ""
+
+#. Description of the plugin
+#: gstlayer.php
+msgid "GST-compliant tax invoices, HSN/SAC codes, buyer GSTIN at checkout and GST reports for WooCommerce — generated on your own server. Nothing is sent to a third party."
+msgstr ""
+
+#. Author of the plugin
+#: gstlayer.php
+msgid "Jasmeet Saini"
+msgstr ""
+
+#. Author URI of the plugin
+#: gstlayer.php
+msgid "https://profiles.wordpress.org/jasmeetsaini/"
+msgstr ""
+
+#: gstlayer.php:75
+msgid "GSTLayer requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-admin.php:74
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:107
+msgid "GST tax rates"
+msgstr ""
+
+#: includes/class-admin.php:110
+msgid "GSTLayer creates one WooCommerce tax class per GST slab and fills it with three rates: CGST and SGST/UTGST for customers in your state, IGST for everyone else. Assign the matching tax class to each product (Product data → General → Tax class). Existing tax classes and rates you created yourself are not touched."
+msgstr ""
+
+#. translators: %s: link to the Supplier section
+#: includes/class-admin.php:118
+#, php-format
+msgid "Set your supplier State / UT in the %s section first."
+msgstr ""
+
+#: includes/class-admin.php:119
+#: includes/class-settings.php:50
+msgid "Supplier"
+msgstr ""
+
+#: includes/class-admin.php:125
+msgid "Supplier state:"
+msgstr ""
+
+#: includes/class-admin.php:132
+msgid "GST tax classes and their status"
+msgstr ""
+
+#: includes/class-admin.php:134
+msgid "Slab"
+msgstr ""
+
+#: includes/class-admin.php:135
+msgid "Tax class"
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "Rates"
+msgstr ""
+
+#: includes/class-admin.php:137
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "Missing"
+msgstr ""
+
+#: includes/class-admin.php:150
+msgid "Needs rebuild"
+msgstr ""
+
+#: includes/class-admin.php:152
+msgid "OK"
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "Rebuild GST tax rates"
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "Create GST tax rates"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin.php:176
+#, php-format
+msgid "Last built %s."
+msgstr ""
+
+#. translators: %s: link to WooCommerce tax settings
+#: includes/class-admin.php:185
+#, php-format
+msgid "Rebuilding deletes and recreates only the rates inside the gst-* classes. Review them under %s. Tax calculation is switched on automatically."
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "WooCommerce → Settings → Tax"
+msgstr ""
+
+#: includes/class-admin.php:198
+#: includes/class-admin.php:271
+#: includes/class-admin.php:325
+#: includes/class-reports.php:283
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: includes/class-admin.php:278
+#: includes/class-admin.php:334
+#: includes/class-customer.php:146
+msgid "Order not found."
+msgstr ""
+
+#. translators: 1: number of classes 2: number of rates
+#: includes/class-admin.php:306
+#, php-format
+msgid "GST tax rates ready: %1$d tax classes, %2$d rates."
+msgstr ""
+
+#: includes/class-admin.php:309
+msgid "Tax invoice issued."
+msgstr ""
+
+#: includes/class-admin.php:312
+msgid "GST breakdown recalculated."
+msgstr ""
+
+#: includes/class-admin.php:374
+msgid "Choose invoice logo"
+msgstr ""
+
+#: includes/class-admin.php:374
+msgid "Use this logo"
+msgstr ""
+
+#: includes/class-admin.php:374
+msgid "Invoice logo selected. Save changes to keep it."
+msgstr ""
+
+#: includes/class-admin.php:374
+msgid "Invoice logo removed. Save changes to keep it."
+msgstr ""
+
+#: includes/class-admin.php:374
+#: includes/class-admin.php:378
+msgid "Current invoice logo"
+msgstr ""
+
+#: includes/class-admin.php:381
+msgid "Select image"
+msgstr ""
+
+#: includes/class-admin.php:382
+msgid "Remove"
+msgstr ""
+
+#: includes/class-checkout-fields.php:73
+#: includes/class-checkout-fields.php:152
+msgid "GSTIN (GST-registered businesses)"
+msgstr ""
+
+#: includes/class-checkout-fields.php:74
+msgid "GSTIN (optional, for GST-registered businesses)"
+msgstr ""
+
+#: includes/class-checkout-fields.php:82
+msgid "15-character GSTIN, e.g. 27AAPFU0939F1ZV"
+msgstr ""
+
+#: includes/class-checkout-fields.php:94
+#: includes/class-checkout-fields.php:143
+msgid "Business / legal name (for GST invoice)"
+msgstr ""
+
+#: includes/class-checkout-fields.php:95
+msgid "Business / legal name (optional)"
+msgstr ""
+
+#: includes/class-checkout-fields.php:155
+msgid "15 characters, for example 27AAPFU0939F1ZV. Leave empty if you are not GST-registered."
+msgstr ""
+
+#: includes/class-checkout-fields.php:194
+#: includes/class-checkout-fields.php:213
+msgid "Legal name (GST)"
+msgstr ""
+
+#: includes/class-checkout-fields.php:198
+#: includes/class-checkout-fields.php:217
+#: includes/class-settings.php:197
+msgid "GSTIN"
+msgstr ""
+
+#: includes/class-customer.php:83
+msgid "Tax invoice"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/class-customer.php:85
+#, php-format
+msgid "Download tax invoice for order %s (PDF)"
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/class-customer.php:103
+#, php-format
+msgid "Download tax invoice %s (PDF)"
+msgstr ""
+
+#: includes/class-customer.php:152
+msgid "You are not allowed to view this invoice."
+msgstr ""
+
+#: includes/class-documents.php:258
+msgid "Could not write to the invoice register."
+msgstr ""
+
+#: includes/class-documents.php:262
+msgid "Could not allocate an invoice number after several attempts. Please try again."
+msgstr ""
+
+#: includes/class-gstin.php:58
+msgid "GSTIN must be exactly 15 characters."
+msgstr ""
+
+#: includes/class-gstin.php:61
+msgid "GSTIN format is invalid (expected e.g. 27AAPFU0939F1ZV)."
+msgstr ""
+
+#: includes/class-gstin.php:64
+msgid "GSTIN state code is not a valid Indian state code."
+msgstr ""
+
+#: includes/class-gstin.php:67
+msgid "GSTIN check digit does not match. Please re-check the number."
+msgstr ""
+
+#: includes/class-order-gst.php:166
+msgid "Supplier state is not set in WooCommerce → Settings → GST."
+msgstr ""
+
+#: includes/class-order-gst.php:171
+msgid "Customer address is outside India — treated as export (zero-rated); confirm with your CA."
+msgstr ""
+
+#: includes/class-order-gst.php:174
+msgid "Could not determine the place of supply (customer state missing)."
+msgstr ""
+
+#: includes/class-order-gst.php:181
+msgid "Buyer GSTIN fails validation."
+msgstr ""
+
+#: includes/class-order-gst.php:184
+msgid "Buyer GSTIN state differs from the place of supply — check whether a bill-to/ship-to supply applies."
+msgstr ""
+
+#. translators: 1: computed total 2: order total
+#: includes/class-order-gst.php:196
+#, php-format
+msgid "Computed total %1$s differs from the order total %2$s (rounding or untaxed fees)."
+msgstr ""
+
+#. translators: %s: line item name
+#: includes/class-order-gst.php:310
+#, php-format
+msgid "\"%s\" has tax from a rate that is not recognised as CGST/SGST/IGST/Cess."
+msgstr ""
+
+#. translators: %s: line item name
+#: includes/class-order-gst.php:314
+#, php-format
+msgid "\"%s\" was charged IGST on an intra-state supply — rebuild GST tax rates."
+msgstr ""
+
+#. translators: %s: line item name
+#: includes/class-order-gst.php:318
+#, php-format
+msgid "\"%s\" was charged CGST/SGST on an inter-state supply — rebuild GST tax rates."
+msgstr ""
+
+#. translators: %s: line item name
+#: includes/class-order-gst.php:322
+#, php-format
+msgid "\"%s\" has no HSN/SAC code."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-order-gst.php:414
+#, php-format
+msgid "GSTLayer: could not issue tax invoice — %s"
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/class-order-gst.php:421
+#, php-format
+msgid "GSTLayer: tax invoice %s issued."
+msgstr ""
+
+#: includes/class-order-gst.php:450
+#: includes/class-settings.php:39
+msgid "GST"
+msgstr ""
+
+#: includes/class-order-gst.php:469
+msgid "Intra-state (CGST + "
+msgstr ""
+
+#: includes/class-order-gst.php:470
+msgid "Inter-state (IGST)"
+msgstr ""
+
+#: includes/class-order-gst.php:471
+#: templates/invoice.php:149
+msgid "Export"
+msgstr ""
+
+#: includes/class-order-gst.php:472
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-order-gst.php:476
+msgid "Supply:"
+msgstr ""
+
+#: includes/class-order-gst.php:477
+msgid "Place of supply:"
+msgstr ""
+
+#: includes/class-order-gst.php:480
+msgid "Buyer GSTIN:"
+msgstr ""
+
+#: includes/class-order-gst.php:483
+msgid "invalid"
+msgstr ""
+
+#: includes/class-order-gst.php:485
+msgid "None (B2C)"
+msgstr ""
+
+#: includes/class-order-gst.php:489
+msgid "Legal name:"
+msgstr ""
+
+#: includes/class-order-gst.php:493
+msgid "GST by line item"
+msgstr ""
+
+#: includes/class-order-gst.php:496
+msgid "HSN"
+msgstr ""
+
+#: includes/class-order-gst.php:497
+#: includes/class-reports.php:231
+#: templates/invoice.php:166
+msgid "Taxable"
+msgstr ""
+
+#: includes/class-order-gst.php:498
+#: templates/invoice.php:165
+msgid "Rate"
+msgstr ""
+
+#: includes/class-order-gst.php:499
+msgid "Tax"
+msgstr ""
+
+#: includes/class-order-gst.php:508
+msgid "HSN missing"
+msgstr ""
+
+#: includes/class-order-gst.php:519
+msgid "GST totals"
+msgstr ""
+
+#: includes/class-order-gst.php:520
+msgid "Taxable value"
+msgstr ""
+
+#: includes/class-order-gst.php:529
+#: includes/class-reports.php:235
+#: templates/invoice.php:249
+msgid "Cess"
+msgstr ""
+
+#: includes/class-order-gst.php:531
+msgid "Invoice total"
+msgstr ""
+
+#: includes/class-order-gst.php:535
+msgid "GST warnings"
+msgstr ""
+
+#: includes/class-order-gst.php:544
+msgid "Tax invoice:"
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/class-order-gst.php:550
+#, php-format
+msgid ": tax invoice %s"
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/class-order-gst.php:552
+#, php-format
+msgid ": tax invoice %s (opens in a new tab)"
+msgstr ""
+
+#: includes/class-order-gst.php:554
+msgid "Download PDF"
+msgstr ""
+
+#: includes/class-order-gst.php:555
+msgid "Preview"
+msgstr ""
+
+#: includes/class-order-gst.php:558
+msgid "Tax invoice not issued yet."
+msgstr ""
+
+#: includes/class-order-gst.php:559
+msgid "Issue tax invoice now"
+msgstr ""
+
+#: includes/class-order-gst.php:561
+msgid "Recalculate GST breakdown"
+msgstr ""
+
+#: includes/class-pdf.php:99
+#: includes/class-pdf.php:208
+#: includes/class-pdf.php:234
+msgid "No tax invoice has been issued for this order yet."
+msgstr ""
+
+#: includes/class-pdf.php:110
+msgid "BILL OF SUPPLY"
+msgstr ""
+
+#: includes/class-pdf.php:110
+msgid "TAX INVOICE"
+msgstr ""
+
+#: includes/class-pdf.php:170
+msgid "PDF engine missing: run composer install or reinstall the plugin."
+msgstr ""
+
+#: includes/class-pdf.php:220
+msgid "Could not write the invoice PDF to the uploads directory."
+msgstr ""
+
+#: includes/class-product-fields.php:117
+#: includes/class-product-fields.php:154
+msgid "HSN / SAC code"
+msgstr ""
+
+#: includes/class-product-fields.php:118
+msgid "e.g. 6109 (goods) or 998314 (services)"
+msgstr ""
+
+#: includes/class-product-fields.php:119
+msgid "4–8 digit HSN (goods) or SAC (services). Leave empty to inherit from the product category or the GST default."
+msgstr ""
+
+#: includes/class-product-fields.php:155
+msgid "Inherit from parent"
+msgstr ""
+
+#: includes/class-product-fields.php:156
+msgid "Override the parent product HSN/SAC for this variation."
+msgstr ""
+
+#: includes/class-product-fields.php:185
+#: includes/class-product-fields.php:201
+msgid "Default HSN / SAC code"
+msgstr ""
+
+#: includes/class-product-fields.php:187
+#: includes/class-product-fields.php:204
+msgid "Products in this category without their own HSN/SAC inherit this code."
+msgstr ""
+
+#: includes/class-reports.php:174
+msgid "HSN summary"
+msgstr ""
+
+#: includes/class-reports.php:175
+msgid "Outward supplies grouped by HSN/SAC and rate, from the tax invoices issued in the period. Matches the HSN sheet of GSTR-1. Credit notes are not deducted (Pro)."
+msgstr ""
+
+#: includes/class-reports.php:182
+msgid "From"
+msgstr ""
+
+#: includes/class-reports.php:183
+msgid "To"
+msgstr ""
+
+#: includes/class-reports.php:184
+msgid "Show"
+msgstr ""
+
+#: includes/class-reports.php:201
+msgid "Export CSV (GSTR-1 HSN format)"
+msgstr ""
+
+#. translators: 1: invoice count 2: from date 3: to date
+#: includes/class-reports.php:208
+#, php-format
+msgid "%1$d tax invoices between %2$s and %3$s."
+msgstr ""
+
+#. translators: %d: skipped count
+#: includes/class-reports.php:216
+#, php-format
+msgid "%d invoices skipped because their order no longer exists."
+msgstr ""
+
+#: includes/class-reports.php:222
+msgid "HSN summary of outward supplies"
+msgstr ""
+
+#: includes/class-reports.php:225
+#: templates/invoice.php:163
+msgid "HSN/SAC"
+msgstr ""
+
+#: includes/class-reports.php:226
+#: templates/invoice.php:162
+msgid "Description"
+msgstr ""
+
+#: includes/class-reports.php:227
+msgid "Unit Quantity Code"
+msgstr ""
+
+#: includes/class-reports.php:227
+msgid "UQC"
+msgstr ""
+
+#: includes/class-reports.php:228
+msgid "Rate %"
+msgstr ""
+
+#: includes/class-reports.php:229
+#: templates/invoice.php:164
+msgid "Qty"
+msgstr ""
+
+#: includes/class-reports.php:230
+msgid "Total value"
+msgstr ""
+
+#: includes/class-reports.php:234
+msgid "SGST/UTGST"
+msgstr ""
+
+#: includes/class-reports.php:240
+msgid "No invoices in this period."
+msgstr ""
+
+#: includes/class-reports.php:262
+#: templates/invoice.php:177
+msgid "Total"
+msgstr ""
+
+#: includes/class-reports.php:274
+msgid "UQC: NOS for goods, OTH for services and shipping. Per-product units arrive in Pro."
+msgstr ""
+
+#: includes/class-settings.php:51
+msgid "Invoice"
+msgstr ""
+
+#: includes/class-settings.php:52
+msgid "Tax rates"
+msgstr ""
+
+#: includes/class-settings.php:53
+msgid "Reports"
+msgstr ""
+
+#: includes/class-settings.php:54
+#: includes/class-settings.php:347
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-settings.php:171
+msgid "Select a state…"
+msgstr ""
+
+#: includes/class-settings.php:178
+msgid "Supplier (your business)"
+msgstr ""
+
+#: includes/class-settings.php:180
+msgid "These details print on every tax invoice. GSTIN is validated including its check digit."
+msgstr ""
+
+#: includes/class-settings.php:184
+msgid "Legal name"
+msgstr ""
+
+#: includes/class-settings.php:185
+msgid "As registered on the GST portal."
+msgstr ""
+
+#: includes/class-settings.php:191
+msgid "Trade name"
+msgstr ""
+
+#: includes/class-settings.php:205
+msgid "Supplier type"
+msgstr ""
+
+#: includes/class-settings.php:210
+msgid "Regular (issues Tax Invoice)"
+msgstr ""
+
+#: includes/class-settings.php:211
+msgid "Composition scheme (issues Bill of Supply)"
+msgstr ""
+
+#: includes/class-settings.php:215
+msgid "Address line 1"
+msgstr ""
+
+#: includes/class-settings.php:221
+msgid "Address line 2"
+msgstr ""
+
+#: includes/class-settings.php:227
+msgid "City"
+msgstr ""
+
+#: includes/class-settings.php:232
+msgid "State / UT"
+msgstr ""
+
+#: includes/class-settings.php:233
+msgid "Determines intra-state (CGST + SGST/UTGST) vs inter-state (IGST) supply."
+msgstr ""
+
+#: includes/class-settings.php:239
+msgid "PIN code"
+msgstr ""
+
+#: includes/class-settings.php:245
+msgid "Phone"
+msgstr ""
+
+#: includes/class-settings.php:250
+msgid "Email"
+msgstr ""
+
+#: includes/class-settings.php:255
+msgid "Place of supply basis"
+msgstr ""
+
+#: includes/class-settings.php:256
+msgid "For goods the place of supply is where delivery terminates (shipping address). Choose billing if you sell services only."
+msgstr ""
+
+#: includes/class-settings.php:261
+msgid "Shipping address, fall back to billing"
+msgstr ""
+
+#: includes/class-settings.php:262
+msgid "Billing address"
+msgstr ""
+
+#: includes/class-settings.php:287
+msgid "Tax invoice numbering"
+msgstr ""
+
+#: includes/class-settings.php:289
+msgid "Rule 46 requires a consecutive serial number, unique for a financial year, up to 16 characters (letters, digits, \"-\" and \"/\")."
+msgstr ""
+
+#: includes/class-settings.php:293
+msgid "Prefix"
+msgstr ""
+
+#: includes/class-settings.php:294
+msgid "Placeholders: {FY} = 26-27, {YYYY} = 2026, {YY} = 26. Example: INV/{FY}/ → INV/26-27/0001"
+msgstr ""
+
+#: includes/class-settings.php:300
+msgid "Number padding"
+msgstr ""
+
+#: includes/class-settings.php:301
+msgid "Digits in the sequence part, e.g. 4 → 0001."
+msgstr ""
+
+#: includes/class-settings.php:311
+msgid "Reset every financial year"
+msgstr ""
+
+#: includes/class-settings.php:312
+msgid "Start again from 1 on 1 April (recommended; include {FY} in the prefix)."
+msgstr ""
+
+#: includes/class-settings.php:318
+msgid "Issue invoice when order reaches"
+msgstr ""
+
+#: includes/class-settings.php:319
+msgid "The invoice number is assigned the first time the order enters one of these statuses and never changes afterwards."
+msgstr ""
+
+#: includes/class-settings.php:327
+msgid "Invoice logo"
+msgstr ""
+
+#: includes/class-settings.php:328
+msgid "PNG or JPG, printed top-left of the invoice."
+msgstr ""
+
+#: includes/class-settings.php:352
+msgid "GST slabs"
+msgstr ""
+
+#: includes/class-settings.php:353
+msgid "Comma-separated percentages used by \"Create GST tax rates\". Default 0,5,12,18,28. Add 3 or 0.25 if you sell gold or precious stones."
+msgstr ""
+
+#: includes/class-settings.php:359
+msgid "Default HSN/SAC"
+msgstr ""
+
+#: includes/class-settings.php:360
+msgid "Used when a product has no HSN/SAC and its category has none."
+msgstr ""
+
+#: includes/class-settings.php:365
+msgid "Shipping SAC"
+msgstr ""
+
+#: includes/class-settings.php:366
+msgid "SAC printed against shipping charges. 996812 = courier services."
+msgstr ""
+
+#: includes/class-settings.php:372
+msgid "Checkout fields"
+msgstr ""
+
+#: includes/class-settings.php:373
+msgid "Show a GSTIN field at checkout (optional for the customer, validated when filled)."
+msgstr ""
+
+#: includes/class-settings.php:380
+msgid "Show a \"Business / legal name\" field at checkout."
+msgstr ""
+
+#: includes/class-settings.php:387
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-settings.php:388
+msgid "Remove all GSTLayer data (settings, HSN codes, order GST data, invoice register) when the plugin is deleted. Invoices are legal records — leave this off unless you are sure."
+msgstr ""
+
+#. translators: %s: percentage
+#: includes/class-tax-rates.php:59
+#, php-format
+msgid "GST %s%%"
+msgstr ""
+
+#: includes/class-tax-rates.php:91
+msgid "Set your supplier State / UT in the Supplier section first."
+msgstr ""
+
+#: templates/invoice.php:105
+msgid "Invoice No."
+msgstr ""
+
+#: templates/invoice.php:106
+msgid "Invoice Date"
+msgstr ""
+
+#: templates/invoice.php:107
+msgid "Order No."
+msgstr ""
+
+#: templates/invoice.php:108
+msgid "Order Date"
+msgstr ""
+
+#: templates/invoice.php:109
+msgid "Place of Supply"
+msgstr ""
+
+#: templates/invoice.php:110
+msgid "Reverse Charge"
+msgstr ""
+
+#: templates/invoice.php:110
+msgid "No"
+msgstr ""
+
+#: templates/invoice.php:120
+msgid "Billed to"
+msgstr ""
+
+#: templates/invoice.php:136
+msgid "Shipped to"
+msgstr ""
+
+#: templates/invoice.php:140
+msgid "Same as billing address"
+msgstr ""
+
+#: templates/invoice.php:145
+msgid "Intra-state supply"
+msgstr ""
+
+#: templates/invoice.php:147
+msgid "Inter-state supply"
+msgstr ""
+
+#: templates/invoice.php:168
+msgid "GST %"
+msgstr ""
+
+#: templates/invoice.php:201
+msgid "Shipping"
+msgstr ""
+
+#: templates/invoice.php:204
+msgid "Discount"
+msgstr ""
+
+#: templates/invoice.php:231
+msgid "Amount in words"
+msgstr ""
+
+#: templates/invoice.php:235
+msgid "Includes cess / other taxes as listed."
+msgstr ""
+
+#: templates/invoice.php:240
+msgid "Taxable Value"
+msgstr ""
+
+#: templates/invoice.php:252
+msgid "Other tax"
+msgstr ""
+
+#: templates/invoice.php:254
+msgid "Invoice Total"
+msgstr ""
+
+#: templates/invoice.php:256
+msgid "Payment:"
+msgstr ""
+
+#: templates/invoice.php:266
+msgid "Declaration: We declare that this invoice shows the actual price of the goods/services described and that all particulars are true and correct."
+msgstr ""
+
+#. translators: %s: supplier legal name
+#: templates/invoice.php:272
+#, php-format
+msgid "For %s"
+msgstr ""
+
+#: templates/invoice.php:274
+msgid "Authorised Signatory"
+msgstr ""
+
+#: templates/invoice.php:281
+msgid "Composition taxable person, not eligible to collect tax on supplies."
+msgstr ""
+
+#: templates/invoice.php:284
+msgid "This is a computer-generated invoice and does not require a physical signature."
+msgstr ""
